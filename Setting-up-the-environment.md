@@ -2,6 +2,8 @@ All the lab exercises involving ROS use Docker containers for setting up the wor
 
 Although Docker can be installed and used on all the mainstream operating systems (Linux, Windows and macOS), we strongly recommend using Linux since the Lab computers use Linux (Specifically Ubuntu) and ROS provides [Tier 1 support](https://ros.org/reps/rep-2000.html#humble-hawksbill-may-2022-may-2027) for Ubuntu which guarantees maximum stability and functionality.
 
+>**Note:** This is only required on your personal computer for the first time. All the lab computers have this set up and configured.
+
 ## Install Docker
 
 Please note that Docker is distributed in two ways: Docker Desktop (Backend + GUI) and Docker Engine (Just the backend with CLI). Docker Engine is required for this course.
