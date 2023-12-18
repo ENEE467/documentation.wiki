@@ -2,5 +2,5 @@ Welcome to the ENEE467 wiki! This is the home to all the reading material for La
 
 ## Contents
 - [Setting up the environment](https://github.com/ENEE467/documentation/wiki/Setting-up-the-environment)
-- Lab 6
-- [Lab 7](https://github.com/ENEE467/documentation/wiki/Lab-7-Instructions)
+- [Lab 6](https://github.com/ENEE467/documentation/wiki/Lab-7-Instructions)
+- Lab 7
